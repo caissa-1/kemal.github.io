@@ -1,0 +1,297 @@
+/* ==========================================================================
+   OWNER ADMIN PANEL — Minimal Editorial Dashboard
+   ========================================================================== */
+
+.admin-auth-wrap {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.admin-auth-wrap[hidden],
+#dashboard-view[hidden] {
+  display: none;
+}
+
+.admin-auth-card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--surface);
+  box-shadow: var(--card-shadow);
+  padding: 2rem;
+}
+
+.admin-auth-title {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.admin-auth-sub {
+  margin: 0 0 1.25rem;
+  font-size: 0.84rem;
+  color: var(--ink-secondary);
+}
+
+.mode-banner {
+  margin-bottom: 1.15rem;
+  padding: 0.7rem 0.85rem;
+  border-radius: 8px;
+  background: var(--canvas);
+  border: 1px solid var(--hairline-strong);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+.admin-topbar {
+  background: var(--surface);
+}
+
+.admin-topbar-inner {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-block: 0.6rem;
+}
+
+.admin-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.admin-brand strong {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 500;
+}
+
+.admin-pill {
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: var(--surface-muted);
+  border: 1px solid var(--hairline);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.admin-pill.is-live {
+  background: rgba(46, 111, 78, 0.12);
+  border-color: rgba(46, 111, 78, 0.3);
+  color: var(--open-dot);
+}
+
+.admin-top-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.btn-compact {
+  width: auto;
+  padding: 0.55rem 0.95rem;
+  font-size: 0.78rem;
+}
+
+.admin-main {
+  padding-top: 1.85rem;
+  padding-bottom: 4rem;
+}
+
+.admin-toolbar {
+  margin-bottom: 1.25rem;
+}
+
+.appt-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.appt-empty {
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px dashed var(--hairline-strong);
+  color: var(--ink-muted);
+  font-size: 0.88rem;
+}
+
+.appt-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1rem 1.5rem;
+  align-items: center;
+  padding: 1.2rem 1.35rem;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  box-shadow: 0 4px 14px rgba(22, 21, 19, 0.025);
+}
+
+.appt-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem 0.8rem;
+  margin-bottom: 0.45rem;
+}
+
+.status-badge {
+  padding: 0.2rem 0.62rem;
+  border-radius: 999px;
+  font-size: 0.71rem;
+  font-weight: 600;
+}
+
+.status-pending {
+  background: rgba(176, 116, 36, 0.13);
+  color: #8b5514;
+}
+
+.status-approved {
+  background: rgba(46, 111, 78, 0.13);
+  color: var(--open-dot);
+}
+
+.status-cancelled {
+  background: var(--busy-red-bg);
+  color: var(--busy-red);
+}
+
+.appt-datetime {
+  font-size: 0.88rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.appt-client {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+
+.appt-client a {
+  margin-left: 0.55rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.appt-meta {
+  font-size: 0.81rem;
+  color: var(--ink-secondary);
+}
+
+.appt-note {
+  margin-top: 0.35rem;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.appt-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  justify-content: flex-end;
+}
+
+.act-btn {
+  padding: 0.48rem 0.85rem;
+  border-radius: 7px;
+  border: 1px solid var(--hairline-strong);
+  background: var(--canvas);
+  font-size: 0.77rem;
+  font-weight: 600;
+  color: var(--ink);
+  cursor: pointer;
+  transition: background-color 0.18s var(--ease), border-color 0.18s var(--ease), color 0.18s var(--ease);
+}
+
+.act-btn:hover {
+  border-color: var(--ink);
+}
+
+.act-approve {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--surface);
+}
+
+.act-approve:hover {
+  background: var(--open-dot);
+  border-color: var(--open-dot);
+}
+
+.act-wa {
+  color: var(--open-dot);
+  border-color: rgba(46, 111, 78, 0.35);
+  background: rgba(46, 111, 78, 0.07);
+}
+
+.act-wa:hover {
+  background: var(--open-dot);
+  border-color: var(--open-dot);
+  color: var(--surface);
+}
+
+.act-cancel {
+  color: var(--busy-red);
+  border-color: var(--busy-red-border);
+  background: var(--busy-red-bg);
+}
+
+.act-cancel:hover {
+  background: var(--busy-red);
+  border-color: var(--busy-red);
+  color: var(--surface);
+}
+
+.admin-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.admin-span-2 {
+  grid-column: 1 / -1;
+}
+
+.form-field select {
+  width: 100%;
+  padding: 0.72rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--hairline-strong);
+  background: var(--surface);
+  font: inherit;
+  font-size: 0.88rem;
+  color: var(--ink);
+}
+
+@media (max-width: 760px) {
+  .appt-card {
+    grid-template-columns: 1fr;
+  }
+
+  .appt-actions {
+    justify-content: flex-start;
+  }
+
+  .admin-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
